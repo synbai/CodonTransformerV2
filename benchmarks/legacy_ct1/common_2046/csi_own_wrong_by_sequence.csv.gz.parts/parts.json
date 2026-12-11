@@ -1,0 +1,12 @@
+{
+  "filename": "csi_own_wrong_by_sequence.csv.gz",
+  "sha256": "1df352a7124c634c245087f4c4fd4d606a779624fa11bc4dbcbc0d67caeafc6e",
+  "bytes": 13257831,
+  "parts": [
+    "part01",
+    "part02",
+    "part03",
+    "part04",
+    "part05"
+  ]
+}
