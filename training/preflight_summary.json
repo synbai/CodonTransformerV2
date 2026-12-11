@@ -1,0 +1,124 @@
+{
+  "all_report_hash_bindings_verified": true,
+  "cpu_tests": {
+    "passed": 78,
+    "skipped": 0
+  },
+  "legacy_cai_current_panel_support": {
+    "requested_records": 4096,
+    "requested_species_count": 1024,
+    "supported_records": 36,
+    "supported_species_count": 9
+  },
+  "limitations": [
+    "Exact equality is reported by all eight remote full endpoint comparisons; exported ZIP does not contain those large checkpoints for an independent reload.",
+    "Frequent clipping and occasional large preclip norms remain; replay equality does not establish that cap0.5 is optimal.",
+    "Each length was independently initialized; full curriculum transitions and per-epoch evaluation are separate release tests."
+  ],
+  "local_package_code_hashes_verified": 26,
+  "plan_identity": "6bbb3d44ff93c640193930f1324271f0abf4f41828656cd1b04bd4edeb92c819",
+  "production_training_enabled": false,
+  "schema": "ct2-reviewed-preflight-summary-v1",
+  "short_probe_extrapolation": {
+    "h100_hours": 2573.0906919133513,
+    "scope": "Old audited candidate active update timers only. Excludes checkpoints, evaluation, startup/restarts, queues and later-corpus variation. New production health checks and diagnostics add overhead.",
+    "wall_hours": 321.6363364891689
+  },
+  "source_archive_sha256": "1956ed85063c0eb74a1b9c86c4f95d4b35b5bbb80035a6473656fbc9bf774713",
+  "source_github_commit": "3833b06",
+  "stages": [
+    {
+      "exact_endpoint_pairs": [
+        "16",
+        "32"
+      ],
+      "full_mask_supervised_target_fraction": 0.257662019287471,
+      "full_mask_window_fraction": 0.049479166666666664,
+      "known_targets": 84367044758,
+      "length": 512,
+      "maximum_preclip_norm": 32.79593276977539,
+      "median_preclip_norm": 1.0596325397491455,
+      "peak_allocated_bytes": 66324694528,
+      "peak_reserved_bytes": 68662853632,
+      "records": 189464448,
+      "reference_active_seconds_per_update": 0.6913334375130944,
+      "reference_clipped_updates": 26,
+      "reference_updates": 32,
+      "stage": 0,
+      "steps": 171696,
+      "tensors_per_pair": 569,
+      "windows": 263429837
+    },
+    {
+      "exact_endpoint_pairs": [
+        "16",
+        "32"
+      ],
+      "full_mask_supervised_target_fraction": 0.4366479370093494,
+      "full_mask_window_fraction": 0.10277157738095238,
+      "known_targets": 84367044758,
+      "length": 1024,
+      "maximum_preclip_norm": 6.3429436683654785,
+      "median_preclip_norm": 0.6352047324180603,
+      "peak_allocated_bytes": 41578416128,
+      "peak_reserved_bytes": 42343596032,
+      "records": 189464448,
+      "reference_active_seconds_per_update": 1.3743983066669898,
+      "reference_clipped_updates": 21,
+      "reference_updates": 32,
+      "stage": 1,
+      "steps": 153428,
+      "tensors_per_pair": 569,
+      "windows": 205974413
+    },
+    {
+      "exact_endpoint_pairs": [
+        "16",
+        "32"
+      ],
+      "full_mask_supervised_target_fraction": 0.6325746641232214,
+      "full_mask_window_fraction": 0.20317150297619047,
+      "known_targets": 84367044758,
+      "length": 1536,
+      "maximum_preclip_norm": 14.154276847839355,
+      "median_preclip_norm": 0.6143126487731934,
+      "peak_allocated_bytes": 62940678656,
+      "peak_reserved_bytes": 64122519552,
+      "records": 189464448,
+      "reference_active_seconds_per_update": 2.326082946055976,
+      "reference_clipped_updates": 17,
+      "reference_updates": 32,
+      "stage": 2,
+      "steps": 145546,
+      "tensors_per_pair": 569,
+      "windows": 195301837
+    },
+    {
+      "exact_endpoint_pairs": [
+        "16",
+        "32"
+      ],
+      "full_mask_supervised_target_fraction": 0.740992368476845,
+      "full_mask_window_fraction": 0.3013427734375,
+      "known_targets": 84367044758,
+      "length": 2048,
+      "maximum_preclip_norm": 4.7710862159729,
+      "median_preclip_norm": 0.4701920598745346,
+      "peak_allocated_bytes": 50395744768,
+      "peak_reserved_bytes": 51352961024,
+      "records": 189464448,
+      "reference_active_seconds_per_update": 3.2585619194142055,
+      "reference_clipped_updates": 15,
+      "reference_updates": 32,
+      "stage": 3,
+      "steps": 150302,
+      "tensors_per_pair": 569,
+      "windows": 192168260
+    }
+  ],
+  "total_known_target_opportunities": 337468179032,
+  "total_optimizer_updates": 620972,
+  "total_record_visits": 757857792,
+  "total_window_visits": 856874347,
+  "training_ready": false
+}

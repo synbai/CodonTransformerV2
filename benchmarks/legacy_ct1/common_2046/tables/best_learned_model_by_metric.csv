@@ -1,0 +1,11 @@
+metric,best_model,best_value,direction
+codon_recovery,stage5_continue_e4,0.4731432491179816,max
+nt_identity,stage5_continue_e4,0.7915519315828248,max
+abs_gc3_error,stage4_e7,0.1676707748498693,min
+formal_csi_own,CT1,0.8636885601021974,max
+cai_top10csi_train,CT1,0.7869226755015563,max
+delta_log_formal_csi_own_minus_wrong,CT1,0.4468553311337607,max
+mean_true_rank,CT1,1939.0204987237385,min
+top100_rate,CT1,0.1256626742587865,max
+profile_mae,stage1_main_e10,33.422039097689144,min
+profile_corr,stage5_continue_e4,0.1442556788928117,max

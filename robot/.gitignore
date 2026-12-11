@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-ct2-studio/
+.env
+.env.*
+credentials.toml
+*.key
+outputs/
+checkpoints/
+/ct2_assets_222395/
+dist/
+*.log
+.DS_Store
+Thumbs.db

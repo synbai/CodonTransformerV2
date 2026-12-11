@@ -1,0 +1,15 @@
+{
+  "source_sha256": "f7fae2663da7fdf5dd4d6922f8c7dbb639dd258928fff5c7786bc9e7b82926ab",
+  "records": 2436,
+  "hosts": {
+    "Arabidopsis thaliana": 965,
+    "Caenorhabditis elegans": 571,
+    "Chlamydomonas reinhardtii": 780,
+    "Saccharomyces cerevisiae S288C": 120
+  },
+  "full_cohort_unique_proteins": 23053,
+  "sha256": {
+    "four_hosts.jsonl.gz": "d646426b507f29c5e713bbe9a107b8749db34866b453c3dd0aec1907fe5766c7",
+    "protein_hashes.txt.gz": "8f12bdf27dee56fd630dd5f784f77a46e475e5996d8b500b21bde36b5608fee7"
+  }
+}

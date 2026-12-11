@@ -1,0 +1,60 @@
+{
+  "archive": "CT2_old_runs.zip",
+  "archive_lfs_declared_sha256": "439b4023eee7c32edf0843eb4c40177588b79facd4d46ce730fb3955261d7e54",
+  "archive_member_crc_verified": true,
+  "archive_members": [
+    {
+      "compressed": 4624767,
+      "crc": 596699381,
+      "method": 8,
+      "name": "CT2/PhaseA/CT1_vs_CT2_Comparison/CT1_vs_CT2_162species_results/CT1_vs_CT2_stage1_to_stage6_final/ct1_vs_ct2_stage1_to_stage6_FINAL_WITH_CAI_20260525_2121/cai_top10csi_train_w8_ct1_vs_ct2_all_trunc2046_common_valid_by_sequence.csv",
+      "offset": 141605049,
+      "size": 23620575
+    },
+    {
+      "compressed": 12987007,
+      "crc": 3570676084,
+      "method": 8,
+      "name": "CT2/PhaseA/CT1_vs_CT2_Comparison/CT1_vs_CT2_162species_results/CT1_vs_CT2_stage1_to_stage6_final/ct1_vs_ct2_stage1_to_stage6_FINAL_WITH_CAI_20260525_2121/ct1_ct2_162species_overlap_manifest_ALL_trunc2046_common.csv",
+      "offset": 146236381,
+      "size": 38303315
+    }
+  ],
+  "archive_rehashed_in_full": false,
+  "cai_by_sequence_csv_sha256": "46e984d4c24d621c476890d6e586945a10abfccccac5e7540202f257b1eb2e07",
+  "commit": "3833b06",
+  "historical_models": [
+    "CT1",
+    "baseline_bfc",
+    "baseline_hfc",
+    "baseline_uniform",
+    "native",
+    "stage1_main_e10",
+    "stage2_e3",
+    "stage3_e14",
+    "stage4_e7",
+    "stage5_continue_e4",
+    "stage5_e3",
+    "stage6_final"
+  ],
+  "legacy_cohort_gzip_sha256": "f7fae2663da7fdf5dd4d6922f8c7dbb639dd258928fff5c7786bc9e7b82926ab",
+  "legacy_cohort_jsonl_sha256": "6f38e777da2330a9a5916090fd71c5a634995cabd2b953a98bfdd420f002ee1f",
+  "manifest_csv_sha256": "fc49cbeaa08a64ed1efb5d7ca7dbb84fdd271796214814c041adf6785686e195",
+  "normalization": "Whitespace/case normalization; terminal protein stop normalization; original retained DNA and prefix length kept. No newly shortened proteins.",
+  "original_manifest_records": 25501,
+  "repository": "https://github.com/AMIRMOHAMMAD-OSS/LCS",
+  "schema": "ct2-legacy-cohort-provenance-v1",
+  "selected_idset_sha256": "cd37d4174f89f1b9f5f1e994f5ad29c1946d8c2c9a698f40e4cae7d5dfcda4f6",
+  "selected_records": 25465,
+  "selected_species": 159,
+  "selection": "Exact eval_id intersection already shared identically by all 12 retained common-valid CAI model groups; no filtering based on current model outputs.",
+  "source_manifest_length_limit": 2046,
+  "source_protocol": "legacy_fixed_prefix2046_no_stop_v1",
+  "source_was_truncated_records": 204,
+  "strict_current_qc_observations": {
+    "accepted": 25161,
+    "internal_stop": 7,
+    "length_mismatch": 13,
+    "translation_mismatch": 284
+  }
+}

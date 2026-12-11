@@ -1,0 +1,20 @@
+{
+  "date_utc": "2026-10-27",
+  "scope": "Local candidate package verification; no remote CPU, GPU or production execution",
+  "unittest_discover": {
+    "total": 149,
+    "passed": 131,
+    "skipped": 18,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 9.717,
+    "skip_reason": "Torch-dependent checks require the pinned Jean Zay environment; remote preparation requires zero skips"
+  },
+  "python_ast_files_passed": 37,
+  "shell_syntax": "PASS",
+  "generated_slurm_syntax": "PASS",
+  "reviewed_preflight_evidence": "PASS",
+  "remote_execution_performed": false,
+  "production_training_enabled": false,
+  "selected_clip": null
+}

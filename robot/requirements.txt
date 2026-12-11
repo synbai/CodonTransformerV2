@@ -1,0 +1,4 @@
+# Optional: install only when running the real CT2 model locally.
+# The web interface and API chat use Python's standard library.
+torch==2.9.1
+transformers==4.51.3

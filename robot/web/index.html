@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Your conversation workspace for protein-to-DNA design. Connect your own AI provider and use CodonTransformer2 locally.">
+  <title>CodonTransformer Robot</title>
+  <link rel="icon" type="image/png" href="/codontransformer-logo.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Workspace">
+      <a class="brand" href="/" aria-label="CodonTransformer Robot home">
+        <span class="brand-mark" aria-hidden="true"><img src="/codontransformer-logo.png" alt="" class="official-logo"></span>
+        <span><strong>CodonTransformer <span>Robot</span></strong><small>Sequence design workspace</small></span>
+      </a>
+      <button class="new-chat button" id="new-chat"><span aria-hidden="true">&#65291;</span> New conversation</button>
+      <button class="settings-launch" id="open-settings" aria-haspopup="dialog"><span aria-hidden="true">&#9881;</span><span><strong>Model &amp; setup</strong><small id="sidebar-model">Connect your own AI</small></span><span aria-hidden="true">&#8250;</span></button>
+
+      <section class="sidebar-section">
+        <h2 class="section-kicker">Expression host</h2>
+        <button class="host-select" id="sidebar-host" aria-haspopup="dialog">
+          <span class="host-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="4" width="14" height="16" rx="7" transform="rotate(35 12 12)" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="1.3" fill="currentColor"/><circle cx="14" cy="14" r="1.3" fill="currentColor"/></svg></span>
+          <span class="host-text"><strong id="sidebar-host-name">E. coli K-12</strong><small id="sidebar-host-strain">MG1655</small></span>
+          <svg class="chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </section>
+
+      <section class="sidebar-section design-overview" aria-labelledby="design-overview-title">
+        <h2 class="section-kicker" id="design-overview-title">Current design</h2>
+        <div id="design-overview">
+          <div class="empty-design"><span class="empty-design-icon" aria-hidden="true">&#8961;</span><p>A sequence starts<br>a new possibility.</p><small>Your design summary will appear here.</small></div>
+        </div>
+      </section>
+
+      <div class="sidebar-bottom">
+        <div class="workspace-note"><span class="shield-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5 16 5v4.5c0 4-6 7.5-6 7.5s-6-3.5-6-7.5V5l6-2.5Z" stroke="currentColor" stroke-width="1.5"/><path d="m7.2 9.6 1.9 1.9 3.7-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Your workspace, your model<br><small>CT2 runs on your computer</small></span></div>
+        <div class="lab-signature"><span class="lab-avatar" aria-hidden="true"><img src="/codontransformer-logo.png" alt="" class="official-logo"></span><span><strong>CodonTransformer Robot</strong><small>Public research demo</small></span><span class="demo-dot" title="Research demo"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="topbar-title"><button class="icon-button mobile-menu" id="mobile-menu" aria-label="Toggle workspace sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><span class="topbar-muted">Workspace</span><span class="breadcrumb-divider">/</span><strong>Codon design</strong><span class="research-badge">Research demo</span></div>
+        <button class="connection-pill" id="connection-details" aria-haspopup="dialog"><span class="connection-dot checking" id="connection-dot"></span><span id="connection-label">Connecting</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.25"/><path d="M10 9v4M10 6.4v.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      </header>
+
+      <section class="setup-notice" id="version-notice" hidden role="alert">
+        <div><strong>App update needs a restart</strong><p id="version-details"></p></div>
+      </section>
+      <div class="conversation-scroll" id="conversation-scroll">
+        <div class="conversation-inner">
+          <div class="setup-notice" id="setup-notice" hidden><div><strong id="setup-notice-title">Connect your AI model</strong><p id="setup-notice-text"></p></div><button type="button" class="small-button" id="setup-notice-button">Open setup</button></div>
+          <section class="welcome" id="welcome">
+            <div class="welcome-symbol" aria-hidden="true"><img src="/codontransformer-logo.png" alt="" class="official-logo"></div>
+            <p class="welcome-kicker">A CONVERSATION WITH YOUR DESIGN TOOLS</p>
+            <h1>What are we designing today?</h1>
+            <p class="welcome-description">Talk through an idea, turn a protein into DNA with CT2,<br class="desktop-break"> and review potential synthesis concerns together.</p>
+            <div class="starter-grid">
+              <button class="starter" id="start-protein"><span class="starter-icon protein-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m6 17 5-10 7 10M8 13h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="17" r="2" fill="currentColor"/><circle cx="11" cy="7" r="2" fill="currentColor"/><circle cx="18" cy="17" r="2" fill="currentColor"/></svg></span><strong>Start with a protein</strong><span>Paste a sequence or upload a FASTA.</span></button>
+              <button class="starter" id="start-example"><span class="starter-icon example-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3M8 14h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="17" r="1" fill="currentColor"/></svg></span><strong>Explore an example</strong><span>Generate a DNA design for EGFP.</span></button>
+              <button class="starter" id="start-chat"><span class="starter-icon chat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H7l-4 2v-9.5A7.5 7.5 0 0 1 10.5 4h2a7.5 7.5 0 0 1 7.5 7.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10h7M8 14h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><strong>Ask a biology question</strong><span>Discuss hosts, codons, or synthesis.</span></button>
+            </div>
+            <div class="welcome-footnote"><span class="small-check" aria-hidden="true">&#10003;</span> Your protein stays the same. You decide when to refine.</div>
+          </section>
+
+          <section class="messages" id="messages" aria-label="Conversation" aria-live="polite" aria-relevant="additions"></section>
+          <section class="job-card" id="job-card" hidden aria-live="polite">
+            <span class="working-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+            <div class="job-copy"><strong id="job-label">Working on your request</strong><p id="job-detail"></p><p class="cold-load-note" id="cold-load-note" hidden>Your selected model is still responding. Local models may need time to load on their first request.</p><details id="job-technical"><summary>Progress details</summary><pre id="job-technical-text"></pre></details></div>
+            <span class="job-elapsed" id="job-elapsed">0s</span>
+          </section>
+          <div class="error-banner" id="error-banner" hidden role="alert"><span class="error-icon" aria-hidden="true">!</span><div><strong>Something needs attention</strong><p id="error-text"></p><button class="text-button" id="retry-connection">Check connection</button></div><button class="icon-button" id="dismiss-error" aria-label="Dismiss error">&#215;</button></div>
+          <div class="scroll-anchor" id="scroll-anchor"></div>
+        </div>
+      </div>
+
+      <div class="composer-zone">
+        <form class="composer" id="composer-form">
+          <div class="image-attachments" id="image-attachments" aria-label="Images ready to send" hidden></div>
+          <label class="visually-hidden" for="message-input">Your message, protein sequence, or pasted screenshot</label>
+          <textarea id="message-input" rows="1" placeholder="Ask a question, or paste a sequence or screenshot&#8230;" aria-describedby="image-help image-attachment-status" maxlength="16000" spellcheck="false"></textarea>
+          <div class="composer-toolbar"><div class="composer-tools"><button type="button" class="composer-tool" id="upload-image" aria-label="Attach screenshot" title="Upload a PNG, JPEG or WebP screenshot"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><circle cx="7" cy="7" r="1.5" stroke="currentColor" stroke-width="1.4"/><path d="m3 15 4-4 3 3 3-5 4 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Screenshot</span></button><button type="button" class="composer-tool" id="upload-protein" title="Upload one protein FASTA or text file"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m7.5 10.7 4.9-4.9a2 2 0 0 1 2.8 2.8l-6.6 6.6a3.5 3.5 0 1 1-4.9-5l6.8-6.8a4.8 4.8 0 1 1 6.8 6.8l-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>Protein FASTA</span></button><span class="toolbar-divider"></span><button type="button" class="composer-host" id="composer-host" aria-haspopup="dialog"><span class="host-mini-dot"></span><span id="composer-host-name">E. coli K-12</span><svg class="chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><button class="send-button" id="send-button" type="submit">Send</button></div>
+          <p class="image-attachment-status" id="image-attachment-status" role="status" aria-live="polite" hidden></p>
+          <p class="image-help" id="image-help">Send a Twist report screenshot. Choose a model that supports images.</p>
+        </form>
+        <p class="composer-note"><span>Enter to send <span aria-hidden="true">&#183;</span> Shift+Enter for a new line</span><span>Local synthesis checks <span aria-hidden="true">&#183;</span> Twist confirmation pending</span></p>
+      </div>
+    </main>
+  </div>
+  <input type="file" id="image-file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" multiple hidden>
+  <input type="file" id="protein-file" accept=".fasta,.fa,.faa,.txt,text/plain" hidden>
+
+  <dialog id="host-dialog" class="app-dialog" aria-labelledby="host-dialog-title"><div class="dialog-heading"><div><p class="section-kicker">Design context</p><h2 id="host-dialog-title">Choose an expression host</h2></div><button class="icon-button close-dialog" data-dialog="host-dialog" aria-label="Close host selection">&#215;</button></div><p class="dialog-description">Choose a species and strain represented in your CT2 model.</p><label for="host-search" class="visually-hidden">Search expression hosts</label><input id="host-search" class="dialog-input" placeholder="Search a species or strain&#8230;" autocomplete="off"><div class="host-results" id="host-results" aria-live="polite"></div><p class="dialog-footnote">The chosen host applies to the next DNA design. Existing designs keep their original host.</p></dialog>
+  <dialog id="health-dialog" class="app-dialog" aria-labelledby="health-dialog-title"><div class="dialog-heading"><div><p class="section-kicker">Local workspace</p><h2 id="health-dialog-title">Model connections</h2></div><button class="icon-button close-dialog" data-dialog="health-dialog" aria-label="Close connection details">&#215;</button></div><div id="health-content"></div><div class="dialog-actions"><button class="button secondary-button" id="refresh-health">Refresh status</button><button class="button secondary-button" id="health-open-settings">Model &amp; setup</button></div><p class="dialog-footnote">Configured means your connection details are saved for this session. Use Test &amp; connect to verify the selected model.</p></dialog>
+  <dialog id="settings-dialog" class="app-dialog settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-heading"><div><p class="section-kicker">MAKE YOURSELF AT HOME</p><h2 id="settings-title">Connect your AI model</h2></div><button class="icon-button close-dialog" data-dialog="settings-dialog" aria-label="Close model setup">&times;</button></div>
+    <p class="dialog-description">Choose the assistant you want to chat with. CT2 handles the sequence design on your computer.</p>
+    <form id="settings-form" autocomplete="off">
+      <div class="settings-grid">
+        <div class="form-field"><label for="provider-select">AI provider</label><select class="dialog-input" id="provider-select" required><option value="openai">OpenAI</option></select></div>
+        <div class="form-field"><label for="model-input">Model ID</label><input class="dialog-input" id="model-input" aria-describedby="model-hint" placeholder="Enter the exact model ID" required maxlength="200" spellcheck="false" autocomplete="off"><span class="field-hint" id="model-hint">Use the exact API model ID from your provider.</span></div>
+      </div>
+      <div class="form-field" id="base-url-field" hidden><label for="base-url-input">API base URL</label><input type="url" class="dialog-input" id="base-url-input" placeholder="https://your-provider.example/v1" maxlength="2048" spellcheck="false" autocomplete="off"><span class="field-hint">Your key and requests go to this address. Use HTTPS for a remote server or HTTP for localhost.</span></div>
+      <div class="form-field" id="api-key-field"><div class="field-label-row"><label for="api-key-input">API key <span id="key-optional" hidden>(optional)</span></label><a id="provider-key-link" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">Get an API key &#8599;</a></div><input type="password" class="dialog-input" id="api-key-input" placeholder="Paste your API key" maxlength="4096" spellcheck="false" autocomplete="new-password" autocapitalize="none" aria-describedby="key-hint"><span class="field-hint" id="key-hint">Held in this app's memory for your browser session. Never saved in a report or browser storage.</span></div>
+      <details class="advanced-settings" id="advanced-settings"><summary>Advanced connection options</summary><div class="form-field"><label for="structured-output-select">Structured responses</label><select class="dialog-input" id="structured-output-select"><option value="json_schema">JSON schema</option><option value="json_object">JSON object</option><option value="text">Text with JSON instructions</option></select><span class="field-hint">Model support varies. If your compatible API rejects JSON schema, try JSON object or text. All tool requests are validated before they run.</span></div><div class="form-field"><label for="output-token-input">Output token limit</label><input class="dialog-input" id="output-token-input" type="number" min="256" max="16384" step="1" value="4096" required inputmode="numeric"><span class="field-hint">Maximum tokens per model response, including reasoning tokens where the provider counts them. Increase this if replies are cut short. Larger limits can increase API usage.</span></div></details>
+      <div class="privacy-note"><strong>A note about your API account</strong><p>ChatGPT subscriptions and OpenAI API billing are separate. Requests may use your provider's API credits. Your messages, attached images, and sequence context are sent to the provider you select.</p><p>Disconnect or stop CodonTransformer Robot to clear the saved key. Closing this window alone may leave the session active.</p></div>
+      <div id="settings-status" class="settings-status" hidden role="status" aria-live="polite"></div>
+      <div class="settings-actions"><button type="button" class="button disconnect-button" id="disconnect-provider" hidden>Disconnect</button><span class="settings-action-spacer"></span><button type="submit" class="button secondary-button" id="save-settings">Save connection</button><button type="button" class="button primary-button" id="test-settings">Test &amp; connect</button></div>
+      <p class="test-note">Test &amp; connect checks a text response. For screenshots, select a model that accepts images.</p>
+    </form>
+    <section class="ct2-setup-section" aria-labelledby="ct2-setup-title"><div class="ct2-setup-heading"><span class="setup-step">2</span><div><h3 id="ct2-setup-title">Add CT2 for sequence design</h3><p id="ct2-setup-status">Checking model files...</p></div><span class="health-status unavailable" id="ct2-setup-badge">Checking</span></div><p>You can chat as soon as your AI connection is configured. The tokenizer, species map and model code are included. DNA generation and refinement also need a separately installed CT2 checkpoint. This version prefers <code>update_000273192.ckpt</code> and also supports the earlier verified checkpoint 222395.</p><details><summary>How to connect your CT2 files</summary><p>Model weights are distributed separately from the small app ZIP. Check <a href="https://github.com/AMIRMOHAMMAD-OSS/LCS/releases" target="_blank" rel="noopener noreferrer">LCS model releases</a> for available downloads. From the downloaded app folder, install the checkpoint with:</p><code class="asset-command">python model_assets.py install-checkpoint --checkpoint /path/to/update_000273192.ckpt --root /path/to/ct2-robot</code><p>The installer verifies the file's checksum before accepting it. Then launch with <code>--root /path/to/ct2-robot</code>, or set <code>CT2_STUDIO_ROOT</code> to that directory. See the README for dependency setup and model validation details.</p><p class="asset-root-label">Current CT2 directory</p><code class="asset-root" id="asset-root"></code></details></section>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

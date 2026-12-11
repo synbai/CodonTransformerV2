@@ -1,0 +1,13 @@
+rare_mode,rare_label,metric,best_model,best_model_label,best_value,direction
+all,All codons,abs_mean_minmax_diff,stage1_main_e10,CT2 S1,21.79223083067752,min
+all,All codons,profile_mae,stage1_main_e10,CT2 S1,33.422039097689144,min
+all,All codons,profile_rmse,stage1_main_e10,CT2 S1,39.64279303752016,min
+all,All codons,profile_corr,stage5_continue_e4,CT2 S5 cont,0.1442556788928117,max
+no_rare_0_001,Remove freq < 0.001,abs_mean_minmax_diff,stage1_main_e10,CT2 S1,21.79223083067752,min
+no_rare_0_001,Remove freq < 0.001,profile_mae,stage1_main_e10,CT2 S1,33.422039097689144,min
+no_rare_0_001,Remove freq < 0.001,profile_rmse,stage1_main_e10,CT2 S1,39.64279303752016,min
+no_rare_0_001,Remove freq < 0.001,profile_corr,stage5_continue_e4,CT2 S5 cont,0.1442556788928117,max
+no_rare_0_01,Remove freq < 0.01,abs_mean_minmax_diff,stage1_main_e10,CT2 S1,21.764591789646648,min
+no_rare_0_01,Remove freq < 0.01,profile_mae,stage1_main_e10,CT2 S1,33.399492627980315,min
+no_rare_0_01,Remove freq < 0.01,profile_rmse,stage1_main_e10,CT2 S1,39.61586539264562,min
+no_rare_0_01,Remove freq < 0.01,profile_corr,stage5_continue_e4,CT2 S5 cont,0.1439513471849169,max
