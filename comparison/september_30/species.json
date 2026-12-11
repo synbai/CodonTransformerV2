@@ -1,0 +1,1306 @@
+{
+  "fingerprint": "a9b9a2f2e55ffdc6b96ae4d7269056b3d0541761e979466f2c0a5c7d0e70e105",
+  "continuation_step": 40000,
+  "tag": "fullmask512_species_test",
+  "species_embed_scale": 0.0347,
+  "panels": {
+    "512": {
+      "records": 4096,
+      "modes": {
+        "mlm": {
+          "conditions": {
+            "correct": {
+              "targets": 156020,
+              "raw_loss": 1.2057312835512797,
+              "synonymous_loss": 0.9308642147210019,
+              "raw_accuracy": 0.5341751057556724,
+              "synonymous_accuracy": 0.5824958338674529
+            },
+            "wrong": {
+              "targets": 156020,
+              "raw_loss": 1.2058046866622831,
+              "synonymous_loss": 0.9309746389537766,
+              "raw_accuracy": 0.5339764132803487,
+              "synonymous_accuracy": 0.582168952698372
+            },
+            "wrong_1": {
+              "targets": 156020,
+              "raw_loss": 1.2058818468380375,
+              "synonymous_loss": 0.9310228858958021,
+              "raw_accuracy": 0.533367516985002,
+              "synonymous_accuracy": 0.5818612998333547
+            },
+            "wrong_2": {
+              "targets": 156020,
+              "raw_loss": 1.2056867391113217,
+              "synonymous_loss": 0.9308994556313145,
+              "raw_accuracy": 0.5338866811947186,
+              "synonymous_accuracy": 0.5822074093064992
+            },
+            "unknown": {
+              "targets": 156020,
+              "raw_loss": 1.2058216231861503,
+              "synonymous_loss": 0.9310369734693678,
+              "raw_accuracy": 0.5329252659915396,
+              "synonymous_accuracy": 0.5813741827970773
+            },
+            "zero": {
+              "targets": 156020,
+              "raw_loss": 1.2057685733764383,
+              "synonymous_loss": 0.9309054270509793,
+              "raw_accuracy": 0.5338418151519037,
+              "synonymous_accuracy": 0.5823355980002564
+            },
+            "wrong_mean": {
+              "targets": 156020,
+              "raw_loss": 1.2057910908705476,
+              "synonymous_loss": 0.9309656601602977,
+              "raw_accuracy": 0.5337435371533564,
+              "synonymous_accuracy": 0.582079220612742
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 7.340311100329055e-05,
+              "synonymous_delta": 0.00011042423277477818,
+              "raw_95pct_species_bootstrap": [
+                -0.00014843729066082854,
+                0.0003072783288266975
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -7.962177671540663e-05,
+                0.0003118771259451625
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0001505632867578037,
+              "synonymous_delta": 0.00015867117480023135,
+              "raw_95pct_species_bootstrap": [
+                -8.267129846042264e-05,
+                0.0003729819826608085
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -4.279995210173108e-05,
+                0.000359076470404673
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -4.454443995797211e-05,
+              "synonymous_delta": 3.52409103126049e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0002769109819341579,
+                0.00018513522784417802
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.00016984037671788032,
+                0.00024659279548659436
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 9.033963487048313e-05,
+              "synonymous_delta": 0.0001727587483658951,
+              "raw_95pct_species_bootstrap": [
+                -0.00024672763730181096,
+                0.0004199441942580145
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.00012038113997374542,
+                0.0004911976771790621
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 3.728982515832987e-05,
+              "synonymous_delta": 4.121232997744884e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.00018893838905232515,
+                0.0002646037785131328
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.00015044078030435366,
+                0.00024315354948705394
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 5.980731926770816e-05,
+              "synonymous_delta": 0.00010144543929587228,
+              "raw_95pct_species_bootstrap": [
+                -0.00012762212718928388,
+                0.00024235824527853346
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -6.909921658965948e-05,
+                0.00026713443234576605
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 3599,
+              "correct": {
+                "targets": 118058,
+                "raw_loss": 1.2055879475382139,
+                "synonymous_loss": 0.9315639263557429,
+                "raw_accuracy": 0.5340256484101035,
+                "synonymous_accuracy": 0.5823747649460435
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 5.6483929275696426e-05,
+                "synonymous_delta": 0.00010652218701741191,
+                "raw_95pct_species_bootstrap": [
+                  -0.00015241781090107124,
+                  0.00026360175242528915
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -7.965354361245962e-05,
+                  0.0002875453277874886
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 392,
+              "correct": {
+                "targets": 29976,
+                "raw_loss": 1.2073240896501707,
+                "synonymous_loss": 0.928859474825686,
+                "raw_accuracy": 0.5339271417133707,
+                "synonymous_accuracy": 0.5823992527355217
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 7.271018918762393e-05,
+                "synonymous_delta": 0.00014908144333036674,
+                "raw_95pct_species_bootstrap": [
+                  -0.00036400032205163147,
+                  0.0004624727872607753
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.00024398717776676128,
+                  0.000521119844956124
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 105,
+              "correct": {
+                "targets": 7986,
+                "raw_loss": 1.2018715299086749,
+                "synonymous_loss": 0.9280452223503192,
+                "raw_accuracy": 0.5373153017781117,
+                "synonymous_accuracy": 0.5846481342349111
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 6.0505584601733685e-05,
+                "synonymous_delta": -0.00015240974971584073,
+                "raw_95pct_species_bootstrap": [
+                  -0.0007913017163469628,
+                  0.0008109065218581546
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.00096811909667847,
+                  0.0005594916624093786
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        },
+        "protein_only": {
+          "conditions": {
+            "correct": {
+              "targets": 1040386,
+              "raw_loss": 1.0264111870703383,
+              "synonymous_loss": 1.0263748178236858,
+              "raw_accuracy": 0.5187276645398919,
+              "synonymous_accuracy": 0.5187276645398919
+            },
+            "wrong": {
+              "targets": 1040386,
+              "raw_loss": 1.0275025621368503,
+              "synonymous_loss": 1.027466419966199,
+              "raw_accuracy": 0.5173954666825582,
+              "synonymous_accuracy": 0.5173954666825582
+            },
+            "wrong_1": {
+              "targets": 1040386,
+              "raw_loss": 1.0271989490121567,
+              "synonymous_loss": 1.0271629609833666,
+              "raw_accuracy": 0.5179740980751375,
+              "synonymous_accuracy": 0.5179740980751375
+            },
+            "wrong_2": {
+              "targets": 1040386,
+              "raw_loss": 1.0277212473991308,
+              "synonymous_loss": 1.0276852922857276,
+              "raw_accuracy": 0.5177261131926035,
+              "synonymous_accuracy": 0.5177261131926035
+            },
+            "unknown": {
+              "targets": 1040386,
+              "raw_loss": 1.023929510513437,
+              "synonymous_loss": 1.0238925404183508,
+              "raw_accuracy": 0.5210325782930566,
+              "synonymous_accuracy": 0.5210325782930566
+            },
+            "zero": {
+              "targets": 1040386,
+              "raw_loss": 1.0257593167636894,
+              "synonymous_loss": 1.0257257949037035,
+              "raw_accuracy": 0.5193226360216304,
+              "synonymous_accuracy": 0.5193226360216304
+            },
+            "wrong_mean": {
+              "targets": 1040386,
+              "raw_loss": 1.027474252849379,
+              "synonymous_loss": 1.0274382244117644,
+              "raw_accuracy": 0.5176985593167663,
+              "synonymous_accuracy": 0.5176985593167663
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.00109137506651178,
+              "synonymous_delta": 0.0010916021425131693,
+              "raw_95pct_species_bootstrap": [
+                0.0003793613885207929,
+                0.0018225671422350586
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                0.00037940898908306575,
+                0.0018226303177298318
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0007877619418180683,
+              "synonymous_delta": 0.0007881431596808515,
+              "raw_95pct_species_bootstrap": [
+                0.00012100254304484285,
+                0.0014957883284795492
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                0.00012112709872429176,
+                0.0014966169354967958
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0013100603287923907,
+              "synonymous_delta": 0.0013104744620419063,
+              "raw_95pct_species_bootstrap": [
+                0.0006059583542835405,
+                0.00210598088449826
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                0.0006061688352298824,
+                0.002106360292175053
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.0024816765569015665,
+              "synonymous_delta": -0.002482277405334899,
+              "raw_95pct_species_bootstrap": [
+                -0.0031544426602936417,
+                -0.001760388444107528
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0031550436460660194,
+                -0.0017612746797169797
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.0006518703066491151,
+              "synonymous_delta": -0.0006490229199821229,
+              "raw_95pct_species_bootstrap": [
+                -0.0014247307144041933,
+                0.00010401048161691824
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0014221164258566078,
+                0.0001070307045824309
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0010630657790407433,
+              "synonymous_delta": 0.0010634065880786425,
+              "raw_95pct_species_bootstrap": [
+                0.00045269409561782904,
+                0.001689958158369995
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                0.00045294024024952485,
+                0.0016902936789694183
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 3599,
+              "correct": {
+                "targets": 786977,
+                "raw_loss": 1.024080468352517,
+                "synonymous_loss": 1.0240439981893095,
+                "raw_accuracy": 0.5208297065860883,
+                "synonymous_accuracy": 0.5208297065860883
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0008836649260402162,
+                "synonymous_delta": 0.0008837773231256248,
+                "raw_95pct_species_bootstrap": [
+                  0.00024276332606420461,
+                  0.0015100365256584007
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  0.0002429005574184855,
+                  0.0015101244035089557
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 392,
+              "correct": {
+                "targets": 199871,
+                "raw_loss": 1.0340282662374194,
+                "synonymous_loss": 1.0339914984979066,
+                "raw_accuracy": 0.5106793882053925,
+                "synonymous_accuracy": 0.5106793882053925
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0015171225652402007,
+                "synonymous_delta": 0.0015182725482139742,
+                "raw_95pct_species_bootstrap": [
+                  1.4934838040915302e-05,
+                  0.00329241709568737
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  1.6029229273705885e-05,
+                  0.003293566079194517
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 105,
+              "correct": {
+                "targets": 53538,
+                "raw_loss": 1.0322348785453876,
+                "synonymous_loss": 1.0322014803879465,
+                "raw_accuracy": 0.517875154096156,
+                "synonymous_accuracy": 0.517875154096156
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.002005042714625265,
+                "synonymous_delta": 0.002005720191999635,
+                "raw_95pct_species_bootstrap": [
+                  -0.0011601267608861148,
+                  0.005231620665243209
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0011595007390473298,
+                  0.005232674716628976
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        }
+      }
+    },
+    "1024": {
+      "records": 256,
+      "modes": {
+        "mlm": {
+          "conditions": {
+            "correct": {
+              "targets": 26391,
+              "raw_loss": 1.22139759677424,
+              "synonymous_loss": 0.938740671861803,
+              "raw_accuracy": 0.5283619415709901,
+              "synonymous_accuracy": 0.5753097646925088
+            },
+            "wrong": {
+              "targets": 26391,
+              "raw_loss": 1.221303839824984,
+              "synonymous_loss": 0.9387416015081178,
+              "raw_accuracy": 0.5284756166875071,
+              "synonymous_accuracy": 0.5755371149255428
+            },
+            "wrong_1": {
+              "targets": 26391,
+              "raw_loss": 1.221277926553677,
+              "synonymous_loss": 0.9388107721582863,
+              "raw_accuracy": 0.5276798908718882,
+              "synonymous_accuracy": 0.5746656056989126
+            },
+            "wrong_2": {
+              "targets": 26391,
+              "raw_loss": 1.2211526178266008,
+              "synonymous_loss": 0.9386441915049019,
+              "raw_accuracy": 0.5282103747489675,
+              "synonymous_accuracy": 0.5753855481035202
+            },
+            "unknown": {
+              "targets": 26391,
+              "raw_loss": 1.2214124859033788,
+              "synonymous_loss": 0.9387017225124344,
+              "raw_accuracy": 0.5289682088590808,
+              "synonymous_accuracy": 0.57652229926869
+            },
+            "zero": {
+              "targets": 26391,
+              "raw_loss": 1.220762204553253,
+              "synonymous_loss": 0.9380816977695615,
+              "raw_accuracy": 0.5277935659884051,
+              "synonymous_accuracy": 0.5752339812814975
+            },
+            "wrong_mean": {
+              "targets": 26391,
+              "raw_loss": 1.221244794735087,
+              "synonymous_loss": 0.9387321883904354,
+              "raw_accuracy": 0.5281219607694543,
+              "synonymous_accuracy": 0.5751960895759918
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -9.37569492560303e-05,
+              "synonymous_delta": 9.296463148473682e-07,
+              "raw_95pct_species_bootstrap": [
+                -0.0006129227728387279,
+                0.0004239142477239871
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0004731443434871642,
+                0.0004552831773055535
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00011967022056306338,
+              "synonymous_delta": 7.010029648343799e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0006005839407622013,
+                0.0003463121832353296
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.00037248550546829844,
+                0.0004952903111320895
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00024497894763935406,
+              "synonymous_delta": -9.648035690107595e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0007576128132793504,
+                0.00023606952188588205
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.000558306477950479,
+                0.0003356517852636533
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 1.4889129138718735e-05,
+              "synonymous_delta": -3.8949349368478296e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0007385569654188458,
+                0.0008434004387014727
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0007639646192064605,
+                0.0007485035621874298
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.0006353922209870519,
+              "synonymous_delta": -0.0006589740922413995,
+              "raw_95pct_species_bootstrap": [
+                -0.0011434908934212075,
+                -0.00010522986631357925
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0011479845756880251,
+                -0.00020322266124522744
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00015280203915281747,
+              "synonymous_delta": -8.483471367596419e-06,
+              "raw_95pct_species_bootstrap": [
+                -0.0005978589224406556,
+                0.0002418490899079672
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0003876956741213869,
+                0.0003532870689521805
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 64,
+              "correct": {
+                "targets": 2100,
+                "raw_loss": 1.243304866553806,
+                "synonymous_loss": 0.9393519262035399,
+                "raw_accuracy": 0.5219047619047619,
+                "synonymous_accuracy": 0.5742857142857143
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0003774792527301343,
+                "synonymous_delta": 0.0005284052867338876,
+                "raw_95pct_species_bootstrap": [
+                  -0.0011339921032700662,
+                  0.001912872379846545
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.000827455476182607,
+                  0.0018416765783430668
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 96,
+              "correct": {
+                "targets": 9674,
+                "raw_loss": 1.2328513957886167,
+                "synonymous_loss": 0.9524500938149494,
+                "raw_accuracy": 0.5254289849080008,
+                "synonymous_accuracy": 0.572565639859417
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.00037505560171184556,
+                "synonymous_delta": 0.00047595908863454884,
+                "raw_95pct_species_bootstrap": [
+                  -0.00031262633229441246,
+                  0.0010720788200080415
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -6.140839162774886e-05,
+                  0.0010701734064173486
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 96,
+              "correct": {
+                "targets": 14617,
+                "raw_loss": 1.2106697238726756,
+                "synonymous_loss": 0.9295795182671949,
+                "raw_accuracy": 0.5312307587056168,
+                "synonymous_accuracy": 0.5772730382431416
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": -0.0005783398054987809,
+                "synonymous_delta": -0.0004062370266439096,
+                "raw_95pct_species_bootstrap": [
+                  -0.0011100130542118466,
+                  -2.7855997765932945e-05
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0009431540933997977,
+                  0.00010326176363680535
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        },
+        "protein_only": {
+          "conditions": {
+            "correct": {
+              "targets": 176709,
+              "raw_loss": 1.0387185202382325,
+              "synonymous_loss": 1.0386834316901876,
+              "raw_accuracy": 0.5073765343021578,
+              "synonymous_accuracy": 0.5073765343021578
+            },
+            "wrong": {
+              "targets": 176709,
+              "raw_loss": 1.0390741154788188,
+              "synonymous_loss": 1.039040109053941,
+              "raw_accuracy": 0.5076821214539158,
+              "synonymous_accuracy": 0.5076821214539158
+            },
+            "wrong_1": {
+              "targets": 176709,
+              "raw_loss": 1.03875982697054,
+              "synonymous_loss": 1.0387258708212286,
+              "raw_accuracy": 0.5071388554063461,
+              "synonymous_accuracy": 0.5071388554063461
+            },
+            "wrong_2": {
+              "targets": 176709,
+              "raw_loss": 1.0406648273491215,
+              "synonymous_loss": 1.0406302262948615,
+              "raw_accuracy": 0.5076255312406273,
+              "synonymous_accuracy": 0.5076255312406273
+            },
+            "unknown": {
+              "targets": 176709,
+              "raw_loss": 1.0348451450798302,
+              "synonymous_loss": 1.0348112432642094,
+              "raw_accuracy": 0.5123508140502182,
+              "synonymous_accuracy": 0.5123508140502182
+            },
+            "zero": {
+              "targets": 176709,
+              "raw_loss": 1.0378876080087978,
+              "synonymous_loss": 1.0378556869004463,
+              "raw_accuracy": 0.5085026795465992,
+              "synonymous_accuracy": 0.5085026795465992
+            },
+            "wrong_mean": {
+              "targets": 176709,
+              "raw_loss": 1.039499589932827,
+              "synonymous_loss": 1.039465402056677,
+              "raw_accuracy": 0.507482169366963,
+              "synonymous_accuracy": 0.507482169366963
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0003555952405863932,
+              "synonymous_delta": 0.0003566773637532691,
+              "raw_95pct_species_bootstrap": [
+                -0.001985628378268121,
+                0.0029000466989297833
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.001985051519259398,
+                0.002900653229945462
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 4.130673230767996e-05,
+              "synonymous_delta": 4.243913104101073e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0023641404892785324,
+                0.002362945236709189
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.002362903781032346,
+                0.0023656267849038225
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0019463071108892223,
+              "synonymous_delta": 0.0019467946046738383,
+              "raw_95pct_species_bootstrap": [
+                -0.0005054190850322551,
+                0.004591205826716434
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0005054881871655665,
+                0.004590641694342686
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.0038733751584022562,
+              "synonymous_delta": -0.0038721884259782778,
+              "raw_95pct_species_bootstrap": [
+                -0.005903208706243141,
+                -0.0016410632187607616
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.005902073792303175,
+                -0.0016388652679495224
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00083091222943446,
+              "synonymous_delta": -0.0008277447897414701,
+              "raw_95pct_species_bootstrap": [
+                -0.003104286895822082,
+                0.0016878530981927315
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0031017660685729743,
+                0.001690550174733762
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0007810696945944388,
+              "synonymous_delta": 0.0007819703664893727,
+              "raw_95pct_species_bootstrap": [
+                -0.001242510789211912,
+                0.002832251145528363
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0012412084009417478,
+                0.002833353833626556
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 64,
+              "correct": {
+                "targets": 14044,
+                "raw_loss": 1.031144431515669,
+                "synonymous_loss": 1.0311107848950232,
+                "raw_accuracy": 0.5039874679578468,
+                "synonymous_accuracy": 0.5039874679578468
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": -0.004260334490320261,
+                "synonymous_delta": -0.004260170804176627,
+                "raw_95pct_species_bootstrap": [
+                  -0.007984271956154074,
+                  -0.000898967430750336
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.007984107123080949,
+                  -0.0008991258905244743
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 96,
+              "correct": {
+                "targets": 64565,
+                "raw_loss": 1.053973703351221,
+                "synonymous_loss": 1.0539350147704325,
+                "raw_accuracy": 0.49867575311701384,
+                "synonymous_accuracy": 0.49867575311701384
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0007798873272041939,
+                "synonymous_delta": 0.0007813299534215679,
+                "raw_95pct_species_bootstrap": [
+                  -0.0025978955122341846,
+                  0.0041277949059332865
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0025952396654364434,
+                  0.004129109856439788
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 96,
+              "correct": {
+                "targets": 98100,
+                "raw_loss": 1.0297625529021426,
+                "synonymous_loss": 1.029729627307061,
+                "raw_accuracy": 0.5135881753312946,
+                "synonymous_accuracy": 0.5135881753312946
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0015035755042121066,
+                "synonymous_delta": 0.001504224993100546,
+                "raw_95pct_species_bootstrap": [
+                  -0.001240155827080592,
+                  0.004270671160968731
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0012394919381781876,
+                  0.00427136557222067
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        }
+      }
+    },
+    "2048": {
+      "records": 256,
+      "modes": {
+        "mlm": {
+          "conditions": {
+            "correct": {
+              "targets": 33102,
+              "raw_loss": 1.2127623902869016,
+              "synonymous_loss": 0.9354806660297814,
+              "raw_accuracy": 0.5299377681106882,
+              "synonymous_accuracy": 0.5774273457797112
+            },
+            "wrong": {
+              "targets": 33102,
+              "raw_loss": 1.2125251146531721,
+              "synonymous_loss": 0.9353465882623201,
+              "raw_accuracy": 0.5304513322457858,
+              "synonymous_accuracy": 0.5779711195698145
+            },
+            "wrong_1": {
+              "targets": 33102,
+              "raw_loss": 1.212728600778696,
+              "synonymous_loss": 0.9354996190568305,
+              "raw_accuracy": 0.5289408494954988,
+              "synonymous_accuracy": 0.576641894749562
+            },
+            "wrong_2": {
+              "targets": 33102,
+              "raw_loss": 1.2127123954028227,
+              "synonymous_loss": 0.9356094963530448,
+              "raw_accuracy": 0.5303607032807686,
+              "synonymous_accuracy": 0.5780919581898375
+            },
+            "unknown": {
+              "targets": 33102,
+              "raw_loss": 1.2131251227682995,
+              "synonymous_loss": 0.9359702796245335,
+              "raw_accuracy": 0.529726300525648,
+              "synonymous_accuracy": 0.5777898616397801
+            },
+            "zero": {
+              "targets": 33102,
+              "raw_loss": 1.2123267489796907,
+              "synonymous_loss": 0.9351338672943094,
+              "raw_accuracy": 0.5300283970757054,
+              "synonymous_accuracy": 0.5776388133647514
+            },
+            "wrong_mean": {
+              "targets": 33102,
+              "raw_loss": 1.2126553702782303,
+              "synonymous_loss": 0.9354852345573984,
+              "raw_accuracy": 0.5299176283406843,
+              "synonymous_accuracy": 0.5775683241697379
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00023727563372926861,
+              "synonymous_delta": -0.00013407776746130243,
+              "raw_95pct_species_bootstrap": [
+                -0.0007173585715493247,
+                0.0002451667450719158
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.000558058681493208,
+                0.00030829776268633923
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -3.378950820566968e-05,
+              "synonymous_delta": 1.8953027049190165e-05,
+              "raw_95pct_species_bootstrap": [
+                -0.0005394668522851717,
+                0.00047362259106112483
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0004300100661052721,
+                0.0004481724757423968
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -4.9994884078803596e-05,
+              "synonymous_delta": 0.00012883032326342953,
+              "raw_95pct_species_bootstrap": [
+                -0.0005153113313849436,
+                0.00042615891271103045
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0002885694379190487,
+                0.0005621465223694027
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.00036273248139796543,
+              "synonymous_delta": 0.0004896135947521155,
+              "raw_95pct_species_bootstrap": [
+                -0.00037187204523508313,
+                0.0010810958053962393
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.00020977605716070738,
+                0.0012016145336486907
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00043564130721080173,
+              "synonymous_delta": -0.0003467987354720002,
+              "raw_95pct_species_bootstrap": [
+                -0.0009219350399343522,
+                7.61990465530782e-05
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0007941952036742723,
+                0.00010105467599845242
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00010702000867124725,
+              "synonymous_delta": 4.568527617107111e-06,
+              "raw_95pct_species_bootstrap": [
+                -0.0004982583353114102,
+                0.0003020074029675598
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0003265840597284968,
+                0.00037055976541702817
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 64,
+              "correct": {
+                "targets": 2100,
+                "raw_loss": 1.243304866553806,
+                "synonymous_loss": 0.9393519262035399,
+                "raw_accuracy": 0.5219047619047619,
+                "synonymous_accuracy": 0.5742857142857143
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0003774792527301343,
+                "synonymous_delta": 0.0005284052867338876,
+                "raw_95pct_species_bootstrap": [
+                  -0.0011339921032700662,
+                  0.001912872379846545
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.000827455476182607,
+                  0.0018416765783430668
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 96,
+              "correct": {
+                "targets": 9674,
+                "raw_loss": 1.2328513957886167,
+                "synonymous_loss": 0.9524500938149494,
+                "raw_accuracy": 0.5254289849080008,
+                "synonymous_accuracy": 0.572565639859417
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.00037505560171184556,
+                "synonymous_delta": 0.00047595908863454884,
+                "raw_95pct_species_bootstrap": [
+                  -0.00031262633229441246,
+                  0.0010720788200080415
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -6.140839162774886e-05,
+                  0.0010701734064173486
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 96,
+              "correct": {
+                "targets": 21328,
+                "raw_loss": 1.2006430992430113,
+                "synonymous_loss": 0.9274024640999892,
+                "raw_accuracy": 0.5327738184546137,
+                "synonymous_accuracy": 0.5799418604651163
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": -0.0003733857205893334,
+                "synonymous_delta": -0.0002608238899292156,
+                "raw_95pct_species_bootstrap": [
+                  -0.0008910812074182672,
+                  0.00011630843141752497
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0007222113240291175,
+                  0.00018777889337454238
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        },
+        "protein_only": {
+          "conditions": {
+            "correct": {
+              "targets": 220935,
+              "raw_loss": 1.0355273974954835,
+              "synonymous_loss": 1.0354928181113252,
+              "raw_accuracy": 0.5091044877452644,
+              "synonymous_accuracy": 0.5091044877452644
+            },
+            "wrong": {
+              "targets": 220935,
+              "raw_loss": 1.035838450315031,
+              "synonymous_loss": 1.035804971006778,
+              "raw_accuracy": 0.5085839726616426,
+              "synonymous_accuracy": 0.5085839726616426
+            },
+            "wrong_1": {
+              "targets": 220935,
+              "raw_loss": 1.0353280409674186,
+              "synonymous_loss": 1.0352944960280668,
+              "raw_accuracy": 0.5087831262588545,
+              "synonymous_accuracy": 0.5087831262588545
+            },
+            "wrong_2": {
+              "targets": 220935,
+              "raw_loss": 1.0376337806851201,
+              "synonymous_loss": 1.0375997754339457,
+              "raw_accuracy": 0.5084255550274968,
+              "synonymous_accuracy": 0.5084255550274968
+            },
+            "unknown": {
+              "targets": 220935,
+              "raw_loss": 1.0315764425727634,
+              "synonymous_loss": 1.0315431277050227,
+              "raw_accuracy": 0.513585443682531,
+              "synonymous_accuracy": 0.513585443682531
+            },
+            "zero": {
+              "targets": 220935,
+              "raw_loss": 1.0342941121212565,
+              "synonymous_loss": 1.0342625923942943,
+              "raw_accuracy": 0.5101002557313237,
+              "synonymous_accuracy": 0.5101002557313237
+            },
+            "wrong_mean": {
+              "targets": 220935,
+              "raw_loss": 1.0362667573225233,
+              "synonymous_loss": 1.03623308082293,
+              "raw_accuracy": 0.5085975513159979,
+              "synonymous_accuracy": 0.5085975513159979
+            }
+          },
+          "deltas": {
+            "wrong": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.000311052819547254,
+              "synonymous_delta": 0.0003121528954527769,
+              "raw_95pct_species_bootstrap": [
+                -0.0022463994611442244,
+                0.0028399923585112805
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.002244760613359573,
+                0.0028406616891449737
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_1": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.00019935652806517677,
+              "synonymous_delta": -0.00019832208325847096,
+              "raw_95pct_species_bootstrap": [
+                -0.0024866721992326322,
+                0.0022256718983141143
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.002485726177773495,
+                0.0022273130057191065
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_2": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.002106383189636468,
+              "synonymous_delta": 0.0021069573226204213,
+              "raw_95pct_species_bootstrap": [
+                -0.0005505057662915911,
+                0.005075221072424248
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0005498523967831908,
+                0.0050759223018388665
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "unknown": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.003950954922720057,
+              "synonymous_delta": -0.003949690406302468,
+              "raw_95pct_species_bootstrap": [
+                -0.006011013374185454,
+                -0.0016631188045110488
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.006009653562205304,
+                -0.0016610331218340506
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "zero": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": -0.0012332853742270187,
+              "synonymous_delta": -0.0012302257170308485,
+              "raw_95pct_species_bootstrap": [
+                -0.003613670583911935,
+                0.0014299048240410293
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.0036095471647106885,
+                0.0014324031894342654
+              ],
+              "bootstrap_replicates": 1000
+            },
+            "wrong_mean": {
+              "sign": "positive means correct species has lower loss",
+              "raw_delta": 0.0007393598270395212,
+              "synonymous_delta": 0.0007402627116049111,
+              "raw_95pct_species_bootstrap": [
+                -0.0013149915025441996,
+                0.0029493355289006355
+              ],
+              "synonymous_95pct_species_bootstrap": [
+                -0.001315020323252638,
+                0.002949882117108089
+              ],
+              "bootstrap_replicates": 1000
+            }
+          },
+          "length_strata": {
+            "short": {
+              "records": 64,
+              "correct": {
+                "targets": 14044,
+                "raw_loss": 1.031144431515669,
+                "synonymous_loss": 1.0311107848950232,
+                "raw_accuracy": 0.5039874679578468,
+                "synonymous_accuracy": 0.5039874679578468
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": -0.004260334490320261,
+                "synonymous_delta": -0.004260170804176627,
+                "raw_95pct_species_bootstrap": [
+                  -0.007984271956154074,
+                  -0.000898967430750336
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.007984107123080949,
+                  -0.0008991258905244743
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "medium": {
+              "records": 96,
+              "correct": {
+                "targets": 64565,
+                "raw_loss": 1.053973703351221,
+                "synonymous_loss": 1.0539350147704325,
+                "raw_accuracy": 0.49867575311701384,
+                "synonymous_accuracy": 0.49867575311701384
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.0007798873272041939,
+                "synonymous_delta": 0.0007813299534215679,
+                "raw_95pct_species_bootstrap": [
+                  -0.0025978955122341846,
+                  0.0041277949059332865
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0025952396654364434,
+                  0.004129109856439788
+                ],
+                "bootstrap_replicates": 1000
+              }
+            },
+            "long": {
+              "records": 96,
+              "correct": {
+                "targets": 142326,
+                "raw_loss": 1.027591873674431,
+                "synonymous_loss": 1.0275590663526477,
+                "raw_accuracy": 0.5143403172997204,
+                "synonymous_accuracy": 0.5143403172997204
+              },
+              "wrong_mean_delta": {
+                "sign": "positive means correct species has lower loss",
+                "raw_delta": 0.001214319068111909,
+                "synonymous_delta": 0.0012150500436998442,
+                "raw_95pct_species_bootstrap": [
+                  -0.001517796180068333,
+                  0.0040068451838570366
+                ],
+                "synonymous_95pct_species_bootstrap": [
+                  -0.0015173719291025577,
+                  0.004007713719475665
+                ],
+                "bootstrap_replicates": 1000
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "Fixed development panels; exploratory paired bootstrap over species, not phylogeny or mask/assignment uncertainty.",
+    "Correct absolute performance and retention matter alongside wrong-minus-correct deltas.",
+    "CSI/rank and MinMax-18 are not computed: the original species codon tables and scorer are not in this bundle."
+  ]
+}

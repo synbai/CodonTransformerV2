@@ -1,0 +1,5 @@
+stage,loss_unknown_minus_correct,acc_correct_minus_unknown,top5_correct_minus_unknown
+stage1,11,11,11
+stage2,11,11,11
+stage3,17,17,17
+stage4,9,9,9

@@ -1,0 +1,161 @@
+arm,mode,host,candidate,gain_vs_unknown
+frozen,full,Arabidopsis thaliana,Arabidopsis thaliana,0.03593270823145697
+frozen,full,Arabidopsis thaliana,Caenorhabditis elegans,0.020088981438119297
+frozen,full,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.054479166130521096
+frozen,full,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.01693356744022103
+ordinary,full,Arabidopsis thaliana,Arabidopsis thaliana,0.02166352244483678
+ordinary,full,Arabidopsis thaliana,Caenorhabditis elegans,-0.0037631473706850804
+ordinary,full,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.5971066402149809
+ordinary,full,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.0040551621302889794
+host,full,Arabidopsis thaliana,Arabidopsis thaliana,0.02189428127633843
+host,full,Arabidopsis thaliana,Caenorhabditis elegans,-0.009045538152944824
+host,full,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.5884378749829252
+host,full,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.012754875750634595
+contrastive,full,Arabidopsis thaliana,Arabidopsis thaliana,0.02079497808670898
+contrastive,full,Arabidopsis thaliana,Caenorhabditis elegans,-0.009045390731287283
+contrastive,full,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.6097382739423478
+contrastive,full,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.013165742541077583
+tables,full,Arabidopsis thaliana,Arabidopsis thaliana,0.04626097789346962
+tables,full,Arabidopsis thaliana,Caenorhabditis elegans,0.017327827201873428
+tables,full,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.5809802745939237
+tables,full,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,0.011996925227417883
+frozen,full,Caenorhabditis elegans,Arabidopsis thaliana,0.014802473839085754
+frozen,full,Caenorhabditis elegans,Caenorhabditis elegans,0.008069819837098329
+frozen,full,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.024539943363535027
+frozen,full,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.01295285485945517
+ordinary,full,Caenorhabditis elegans,Arabidopsis thaliana,-0.004566160142085197
+ordinary,full,Caenorhabditis elegans,Caenorhabditis elegans,0.012558882607091497
+ordinary,full,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.5286647839602568
+ordinary,full,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.01306159504610458
+host,full,Caenorhabditis elegans,Arabidopsis thaliana,-0.010244753844436367
+host,full,Caenorhabditis elegans,Caenorhabditis elegans,0.01289350770260077
+host,full,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.5137845010777667
+host,full,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.026078822452131327
+contrastive,full,Caenorhabditis elegans,Arabidopsis thaliana,-0.011146428354552042
+contrastive,full,Caenorhabditis elegans,Caenorhabditis elegans,0.013080001398832655
+contrastive,full,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.5494954509038402
+contrastive,full,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.025697503800080852
+tables,full,Caenorhabditis elegans,Arabidopsis thaliana,0.020918114520540286
+tables,full,Caenorhabditis elegans,Caenorhabditis elegans,0.04421844868097273
+tables,full,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.5857808234761754
+tables,full,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,0.0031491149260036624
+frozen,full,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.04053939975040371
+frozen,full,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.014401036391974898
+frozen,full,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.014267566471314589
+frozen,full,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.001934906302193137
+ordinary,full,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.23302384273131754
+ordinary,full,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.1852276243266259
+ordinary,full,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.038670689026155815
+ordinary,full,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.12844563254861
+host,full,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.21247640915250615
+host,full,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.18910653845529374
+host,full,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.0409407095099876
+host,full,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.14019650708327785
+contrastive,full,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.23470760656161577
+contrastive,full,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.20604031893420258
+contrastive,full,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.040751375164763445
+contrastive,full,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.1484931757113811
+tables,full,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.2220293862793495
+tables,full,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.23254682088233994
+tables,full,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.19775985741089364
+tables,full,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.2765036976547493
+frozen,full,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.003789623814569501
+frozen,full,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,0.0005386553977496263
+frozen,full,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,0.0019437220106945856
+frozen,full,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,-0.0028823096606820343
+ordinary,full,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.02279773832955655
+ordinary,full,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.02053308154940786
+ordinary,full,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.23097890302460405
+ordinary,full,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.007796697173940237
+host,full,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.02196141390660164
+host,full,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.02903261208728675
+host,full,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.21892470011347887
+host,full,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.000474807616269641
+contrastive,full,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.02280861105213446
+contrastive,full,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.030208412698618087
+contrastive,full,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.24434567092829332
+contrastive,full,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.0023004056236122935
+tables,full,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.002112471493064635
+tables,full,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.015823937027868745
+tables,full,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.5466190348585517
+tables,full,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.00592931663045038
+frozen,partial,Arabidopsis thaliana,Arabidopsis thaliana,0.0031051529740733015
+frozen,partial,Arabidopsis thaliana,Caenorhabditis elegans,-0.0006785592961987379
+frozen,partial,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.0021425860229964343
+frozen,partial,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.00372300172634723
+ordinary,partial,Arabidopsis thaliana,Arabidopsis thaliana,0.002358601701029133
+ordinary,partial,Arabidopsis thaliana,Caenorhabditis elegans,-0.0019111127834963175
+ordinary,partial,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.004287686070064095
+ordinary,partial,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.003096061909781956
+host,partial,Arabidopsis thaliana,Arabidopsis thaliana,0.0027243696365429736
+host,partial,Arabidopsis thaliana,Caenorhabditis elegans,-0.013697793121556638
+host,partial,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.01483886372199352
+host,partial,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.011924264425414076
+contrastive,partial,Arabidopsis thaliana,Arabidopsis thaliana,0.0020222071659207605
+contrastive,partial,Arabidopsis thaliana,Caenorhabditis elegans,-0.013964104061408049
+contrastive,partial,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.015893821220853352
+contrastive,partial,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,-0.01224520378345162
+tables,partial,Arabidopsis thaliana,Arabidopsis thaliana,0.045622052020017505
+tables,partial,Arabidopsis thaliana,Caenorhabditis elegans,0.011491389694022315
+tables,partial,Arabidopsis thaliana,Chlamydomonas reinhardtii,-0.5766139909888094
+tables,partial,Arabidopsis thaliana,Saccharomyces cerevisiae S288C,0.011203220360779115
+frozen,partial,Caenorhabditis elegans,Arabidopsis thaliana,0.0031547366548351765
+frozen,partial,Caenorhabditis elegans,Caenorhabditis elegans,0.0023443322560676846
+frozen,partial,Caenorhabditis elegans,Chlamydomonas reinhardtii,0.0001947729251201097
+frozen,partial,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-3.391396152369708e-05
+ordinary,partial,Caenorhabditis elegans,Arabidopsis thaliana,0.0003314034732546971
+ordinary,partial,Caenorhabditis elegans,Caenorhabditis elegans,0.005307578830931156
+ordinary,partial,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.0013580237861924506
+ordinary,partial,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,0.00020092948079092742
+host,partial,Caenorhabditis elegans,Arabidopsis thaliana,-0.006577021961987304
+host,partial,Caenorhabditis elegans,Caenorhabditis elegans,0.0052010880112056
+host,partial,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.007470906993943542
+host,partial,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.01633117227926752
+contrastive,partial,Caenorhabditis elegans,Arabidopsis thaliana,-0.007632383415384796
+contrastive,partial,Caenorhabditis elegans,Caenorhabditis elegans,0.004382051948588061
+contrastive,partial,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.009856932111154548
+contrastive,partial,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.01704740568128978
+tables,partial,Caenorhabditis elegans,Arabidopsis thaliana,0.014637388567080878
+tables,partial,Caenorhabditis elegans,Caenorhabditis elegans,0.041917538588751
+tables,partial,Caenorhabditis elegans,Chlamydomonas reinhardtii,-0.5574605151026762
+tables,partial,Caenorhabditis elegans,Saccharomyces cerevisiae S288C,-0.0018727437179371388
+frozen,partial,Chlamydomonas reinhardtii,Arabidopsis thaliana,0.0020112282307320627
+frozen,partial,Chlamydomonas reinhardtii,Caenorhabditis elegans,0.0015293684235450711
+frozen,partial,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.004561201706374262
+frozen,partial,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,0.002636715946954906
+ordinary,partial,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.00046495348821469533
+ordinary,partial,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.0017170328001529398
+ordinary,partial,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.005700364841656305
+ordinary,partial,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,0.003928633951693694
+host,partial,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.008649088223214049
+host,partial,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.01854798610774569
+host,partial,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.007449970062419858
+host,partial,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.004322558425606425
+contrastive,partial,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.009455736114949199
+contrastive,partial,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.018993801605584035
+contrastive,partial,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.007539718531666879
+contrastive,partial,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.004092910392594269
+tables,partial,Chlamydomonas reinhardtii,Arabidopsis thaliana,-0.223925172228312
+tables,partial,Chlamydomonas reinhardtii,Caenorhabditis elegans,-0.23669527802595144
+tables,partial,Chlamydomonas reinhardtii,Chlamydomonas reinhardtii,0.19238110694169705
+tables,partial,Chlamydomonas reinhardtii,Saccharomyces cerevisiae S288C,-0.27127209274818737
+frozen,partial,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.00042280982347123544
+frozen,partial,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,0.00047527842830754393
+frozen,partial,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,0.0035452892403476507
+frozen,partial,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.003474625351864377
+ordinary,partial,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.007832126103145317
+ordinary,partial,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.005850322698329157
+ordinary,partial,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,0.00010253576175430682
+ordinary,partial,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.002020990520803936
+host,partial,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.01027998641848454
+host,partial,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.017583822515432727
+host,partial,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,0.0013978588616057053
+host,partial,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,-0.006326436693908681
+contrastive,partial,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,-0.012704029167879157
+contrastive,partial,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,-0.017634704427961296
+contrastive,partial,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.0028415403701014907
+contrastive,partial,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,-0.007533730578805771
+tables,partial,Saccharomyces cerevisiae S288C,Arabidopsis thaliana,0.015538815011095991
+tables,partial,Saccharomyces cerevisiae S288C,Caenorhabditis elegans,0.007537967975000017
+tables,partial,Saccharomyces cerevisiae S288C,Chlamydomonas reinhardtii,-0.57219698777087
+tables,partial,Saccharomyces cerevisiae S288C,Saccharomyces cerevisiae S288C,0.020626628994963193

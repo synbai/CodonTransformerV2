@@ -1,0 +1,104 @@
+{
+  "bootstrap_replicates": 2000,
+  "comparison": "Positive improvement = smaller correct-host CE for candidate.",
+  "conditioning_comparison": "Candidate minus reference change in unknown-minus-own CE. Positive means a larger conditioning benefit.",
+  "config": {
+    "arms": [
+      "ordinary",
+      "host",
+      "contrastive"
+    ],
+    "format": "ct2-four-host-training-jobs-v1",
+    "parallel": 9,
+    "score": [
+      {
+        "arm": "frozen",
+        "seed": 11
+      },
+      {
+        "arm": "ordinary",
+        "seed": 11
+      },
+      {
+        "arm": "host",
+        "seed": 11
+      },
+      {
+        "arm": "contrastive",
+        "seed": 11
+      },
+      {
+        "arm": "ordinary",
+        "seed": 22
+      },
+      {
+        "arm": "host",
+        "seed": 22
+      },
+      {
+        "arm": "contrastive",
+        "seed": 22
+      },
+      {
+        "arm": "ordinary",
+        "seed": 33
+      },
+      {
+        "arm": "host",
+        "seed": 33
+      },
+      {
+        "arm": "contrastive",
+        "seed": 33
+      }
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "train": [
+      {
+        "arm": "ordinary",
+        "seed": 11
+      },
+      {
+        "arm": "host",
+        "seed": 11
+      },
+      {
+        "arm": "contrastive",
+        "seed": 11
+      },
+      {
+        "arm": "ordinary",
+        "seed": 22
+      },
+      {
+        "arm": "host",
+        "seed": 22
+      },
+      {
+        "arm": "contrastive",
+        "seed": 22
+      },
+      {
+        "arm": "ordinary",
+        "seed": 33
+      },
+      {
+        "arm": "host",
+        "seed": 33
+      },
+      {
+        "arm": "contrastive",
+        "seed": 33
+      }
+    ]
+  },
+  "estimator": "Mean across training seeds. Within each fixed host, ratio of summed native synonymous NLL to scored sites.",
+  "intervals": "Pointwise paired gene bootstrap within fixed hosts and conditional on the fitted seeds; paired seed SD reported separately.",
+  "panel_sha256": "1d52854c3887196b6cee9b9c6c52771d92a31f2773f43632a701070fc190a1b1",
+  "partial_coverage": "Genes with zero partially masked synonymous-variable positions contribute only to full-mask scores.",
+  "source_sha256": "fa1352be4d4ab98291e02ca8e031c1141c4497e094915f08cd975d645bed7bb0"
+}

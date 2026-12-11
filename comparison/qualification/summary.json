@@ -1,0 +1,57 @@
+{
+  "automatic_selection": false,
+  "candidates": {
+    "0.5": {
+      "clip_value": 0.5,
+      "evaluation_status": "PASS",
+      "reasons": [],
+      "selectable": true,
+      "transition_status": "PASS"
+    },
+    "1.0": {
+      "clip_value": 1.0,
+      "evaluation_status": "PASS",
+      "reasons": [],
+      "selectable": true,
+      "transition_status": "PASS"
+    },
+    "none": {
+      "clip_value": null,
+      "evaluation_status": "PASS",
+      "reasons": [],
+      "selectable": true,
+      "transition_status": "PASS"
+    }
+  },
+  "interpretation": "All clipping candidates attempted; only individually selectable candidates passed every required gate.",
+  "plan_identity": "6bbb3d44ff93c640193930f1324271f0abf4f41828656cd1b04bd4edeb92c819",
+  "production_training_enabled": false,
+  "report_hashes": {
+    "ablations/stage_0/clip_0p5/ablation_report.json": "bc4b2dca7711c77dc9306798f4cefdbbb4edbe2e20e28a7e5d32b5b6d60113fa",
+    "ablations/stage_0/clip_1p0/ablation_report.json": "dd63adc74bd0dbf16b68d8843ab0bc85b476d903b97a2506c6829e3eb2a65819",
+    "ablations/stage_0/clip_none/ablation_report.json": "88321edf9e4722ce76a5e8055ccea5d613a2648abfb8bc24c548cef3cb90d61e",
+    "ablations/stage_3/clip_0p5/ablation_report.json": "2262929389dffe950f41b9e087e2686f8dfadbe4b50a376a71f5df8582b9514d",
+    "ablations/stage_3/clip_1p0/ablation_report.json": "975873f45ed68644aab6322f294f325c0af6e4ab1a8cb996df8eb988f1f5fe90",
+    "ablations/stage_3/clip_none/ablation_report.json": "be15af4dd708b391b83a4298510828a70bd22c7faf668852c48565b4d53cf17d",
+    "transitions/clip_0p5/evaluation/evaluation_manifest.json": "4703bdb53206ff689e99fc851ce82961574a99d78fa7b2dfdfad624a096cfab5",
+    "transitions/clip_0p5/evaluation/summary.json": "fbb4c5db3c0fa097a5d6c55fa39037815792ff2950525d716a4936a05f8869a1",
+    "transitions/clip_0p5/reference/trainer_report.json": "58498586c8f719057b89022edb5ccef9ca7dffd71739d97dcdcbc5772eb3a5ac",
+    "transitions/clip_0p5/resume/trainer_report.json": "053158782603795367cad3a99406c0aa5c85995cdf09e070dec6e223dfb79cbf",
+    "transitions/clip_0p5/split/trainer_report.json": "05577a0e6b74141b913d3dd6a1540e21154e65dd9958d6f98ad784e2a595a214",
+    "transitions/clip_0p5/transition_comparison.json": "0bcb64cccb16d83df41499b7f31f6f477880d9dc75bbd2a18752185adf9f54ce",
+    "transitions/clip_1p0/evaluation/evaluation_manifest.json": "e0aa6d4098491228277a3a839306fadafe4cfaec1f990b0abce721611c9b0a5f",
+    "transitions/clip_1p0/evaluation/summary.json": "7cd94aacb5982cec5dbcf51fee0889a34cb1dd77c8bb07f117d0da09bb584f93",
+    "transitions/clip_1p0/reference/trainer_report.json": "15c96c954c6310f3e2a32638cf679258b7c0cd02f02c29072c955049cb4fa4c6",
+    "transitions/clip_1p0/resume/trainer_report.json": "d73f2d80751dddba5543245c974a15adef4869b188588f8faf03b3c784428b02",
+    "transitions/clip_1p0/split/trainer_report.json": "7a47195d18027e335e979ab558e8da888c362981117d3c50b7c627dc6beaf9a5",
+    "transitions/clip_1p0/transition_comparison.json": "2d742afe87c5418b24891536c10df54d4949e603691f1c3914cd576c0ba76b9a",
+    "transitions/clip_none/evaluation/evaluation_manifest.json": "d99da0b1f4e4120310a4c0c58613173592ab9119b1d181017803b02c9247a20c",
+    "transitions/clip_none/evaluation/summary.json": "4c5bce1480445262dcaa49843176ff596b6a947490293efd5832f3d3a0d4acaf",
+    "transitions/clip_none/reference/trainer_report.json": "caa3b163125321529359d8716a1608671a7d68767ef1f8615ee7c02e4010a39c",
+    "transitions/clip_none/resume/trainer_report.json": "f5f094f98665e197deab00eb571bfb6846b8b06a37030136cad287188da9b74f",
+    "transitions/clip_none/split/trainer_report.json": "d5c4b95020047ef221ead55d66a466f81fb1f1ab6e34b3ba0bc08ca2a0453809",
+    "transitions/clip_none/transition_comparison.json": "29a023531ea95dc714a22d213e583c6eb5d9285679e125cc641767d3783cf9cd"
+  },
+  "schema": "ct2-release-qualification-v1",
+  "status": "QUALIFICATION_COMPLETE"
+}

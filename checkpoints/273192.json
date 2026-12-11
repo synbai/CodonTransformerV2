@@ -1,0 +1,7 @@
+{
+  "update": 273192,
+  "filename": "update_000273192.ckpt",
+  "bytes": 1596499650,
+  "sha256": "2181e8b94eb9f969d38377855244375684415b516ce936bc1f34adf859b7673a",
+  "download_url": "https://github.com/synbai/CodonTransformerV2/releases/download/ct2-model-273192/update_000273192.ckpt"
+}

@@ -1,0 +1,12 @@
+{
+  "test_loss": 1.208923578262329,
+  "test_acc": 0.5312339663505554,
+  "test_top5_acc": 0.9193416237831116,
+  "test_loss_correct": 1.208923578262329,
+  "test_loss_unknown": 1.2094230651855469,
+  "test_loss_wrong": 1.2087444067001343,
+  "test_delta_unk": 0.0004994451301172376,
+  "test_delta_wrong": -0.0001791924296412617,
+  "epoch": 9,
+  "global_step": 80000
+}
