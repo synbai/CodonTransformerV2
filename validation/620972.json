@@ -1,0 +1,38 @@
+{
+  "final_update": 620972,
+  "checkpoint_bytes": 1596499778,
+  "checkpoint_sha256": "b1ce1e9c537ec657c847bb576b5a052ae6b04da96b6e02286c247978f590521e",
+  "evaluation_archive_sha256": "2236f8a4d2f8e3ad4a2cc51cb305a7d510bc05353a41494521df22e89cdc6278",
+  "panel": "current_panel",
+  "weighting": "token",
+  "phases": [
+    {
+      "phase": 1,
+      "update": 171696,
+      "correct_host_full_ce": 1.0163419179231823,
+      "wrong_minus_correct_full_ce": 0.003590123770249809,
+      "wrong_minus_correct_partial_ce": 0.00018432916768529317
+    },
+    {
+      "phase": 2,
+      "update": 325124,
+      "correct_host_full_ce": 1.014023415572734,
+      "wrong_minus_correct_full_ce": 0.004968039045514905,
+      "wrong_minus_correct_partial_ce": 0.0002382169425121372
+    },
+    {
+      "phase": 3,
+      "update": 470670,
+      "correct_host_full_ce": 1.009390772224634,
+      "wrong_minus_correct_full_ce": 0.007238298076090999,
+      "wrong_minus_correct_partial_ce": 0.0003356591255887498
+    },
+    {
+      "phase": 4,
+      "update": 620972,
+      "correct_host_full_ce": 1.011078538981384,
+      "wrong_minus_correct_full_ce": 0.007853489628840027,
+      "wrong_minus_correct_partial_ce": 0.00033344770013998826
+    }
+  ]
+}
