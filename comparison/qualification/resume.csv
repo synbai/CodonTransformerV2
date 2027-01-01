@@ -1,0 +1,7 @@
+clip,completed_updates,compared_branch,status,exact_equality,max_finite_abs
+0.5,3,split,PASS,true,0
+0.5,8,resume,PASS,true,0
+1,3,split,PASS,true,0
+1,8,resume,PASS,true,0
+none,3,split,PASS,true,0
+none,8,resume,PASS,true,0
